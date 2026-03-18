@@ -15,4 +15,4 @@ This project focuses on translating complex market data into an intuitive, execu
 * **Data Transformation:** Utilized Power Query and DAX measures to aggregate trading volumes (calculating the 25bn total sum) and accurately distribute market sentiment percentages.
 
 ## 📸 Dashboard Preview
-![Dashboard Preview](Dashboard_Screenshot.png)
+![Dashboard Preview](Global_Tech_Stock_Analysis_PowerBI.png)
